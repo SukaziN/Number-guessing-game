@@ -9,8 +9,7 @@ function play() {
 
     if (guess === number) {
       isCorrect = true;
-      results.innerHTML = `Computer generated random number: ${number}.
-    Your guess: ${guess}. Congratulations, it's a match!`;
+      results.innerHTML = `Congratulations, it's a match!`;
     } else if (guess > number) {
       alert(
         `Your guess: ${guess}, is greater than the randomly generated number. Try again!`,
