@@ -4,7 +4,7 @@ console.log(number);
 
 let isCorrect = false;
 while (!isCorrect) {
-  let guess = prompt("Guess a number between 1 and 5."); //moving the prompt into the loop crashed the whole thing
+  let guess = prompt("Guess a number between 1 and 5.");
   guess = Number(guess);
   console.log(guess);
 
@@ -21,4 +21,3 @@ while (!isCorrect) {
     );
   }
 }
-//the loop doesn't actually run at all but also doesn't crash or run infinitely as before
