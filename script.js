@@ -18,12 +18,16 @@ function play() {
       console.log(
         "Your guess is greater than the randomly generated number. Try again!",
       );
-      results.innerHTML = `Your guess: ${guess}, is greater than the randomly generated number. Try again!`;
+      alert(
+        `Your guess: ${guess}, is greater than the randomly generated number. Try again!`,
+      );
     } else {
       console.log(
         "Your guess is less than the randomly generated number. Try again!",
       );
-      results.innerHTML = `Your guess: ${guess}, is less than the randomly generated number. Try again!`;
+      alert(
+        `Your guess: ${guess}, is less than the randomly generated number. Try again!`,
+      );
     }
   }
 }
