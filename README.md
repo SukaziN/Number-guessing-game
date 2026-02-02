@@ -1,0 +1,1 @@
+This is a simple game of "guess the number" but with a computer. The user guesses a number between 1 and 5, making it a very easy to win game so you don't start to think your computer is cheating. It provides feedback to help you along and rewards you with a lovely rainbow. It is love at https://sukazin.github.io/Number-guessing-game/ for you to try it out.
